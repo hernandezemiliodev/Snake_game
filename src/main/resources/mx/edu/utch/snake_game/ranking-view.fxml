@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="mx.edu.utch.snake_game.controller.RankingController"
+            prefHeight="500.0" prefWidth="400.0"
+            style="-fx-background-color: linear-gradient(to bottom, #1e1e1e, #3c3c3c);">
+
+    <VBox spacing="20" alignment="CENTER" layoutX="50" layoutY="30" prefWidth="300">
+
+
+        <Label text="🏆 Top 10 Jugadores"
+               style="-fx-font-size: 24px; -fx-text-fill: gold;"/>
+
+
+        <ListView fx:id="rankingList" prefHeight="300"
+                  style="-fx-font-size: 16px; -fx-background-color: #2e2e2e; -fx-text-fill: white;"/>
+
+        <Button text="Volver al menú" onAction="#volverAlMenu"
+                style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 14px;"/>
+    </VBox>
+</AnchorPane>

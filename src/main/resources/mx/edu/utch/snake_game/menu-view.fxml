@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="mx.edu.utch.snake_game.controller.MenuController"
+      alignment="CENTER"
+      spacing="20"
+      style="-fx-background-color: linear-gradient(to bottom, #1e1e1e, #2e2e2e);"
+      prefWidth="600"
+      prefHeight="600">
+
+    <Label text="🐍 The Snake Game 🐍"
+           style="-fx-font-size: 36px; -fx-text-fill: #00ff00;"/>
+
+    <Label text="By Emilio and Aram"
+           style="-fx-font-size: 18px; -fx-text-fill: #cccccc;"/>
+
+    <Button text="Iniciar Juego"
+            onAction="#pedirNombreJugador"
+            style="-fx-font-size: 20px; -fx-background-color: #00aa00; -fx-text-fill: white; -fx-padding: 10px 20px;"/>
+
+    <Button text="¿Cómo jugar?"
+            onAction="#abrirComoJugar"
+            style="-fx-font-size: 18px; -fx-background-color: #0055aa; -fx-text-fill: white; -fx-padding: 8px 16px;"/>
+
+    <Button text="Ranking"
+            onAction="#abrirRanking"
+            style="-fx-font-size: 18px; -fx-background-color: #aa5500; -fx-text-fill: white; -fx-padding: 8px 16px;"/>
+</VBox>
